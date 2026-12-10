@@ -1,0 +1,6 @@
+{
+  "name": "LumenRaw",
+  "description": "True-to-life maximum resolution RAW HDR camera with zero artificial sharpening, custom multi-exposure curve merging, and non-destructive radiance editing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

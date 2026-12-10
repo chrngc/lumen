@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">LumenRaw</string>
+    <string name="camera_permission_title">Camera Access Required</string>
+    <string name="camera_permission_body">LumenRaw accesses the Camera2 RAW sensor directly to capture unsharpened, true-to-life HDR images.</string>
+    <string name="grant_camera_permission">Enable Camera Sensor</string>
+    <string name="gallery_empty_title">No Linear HDR Captures Yet</string>
+    <string name="gallery_empty_subtitle">Capture a frame in the viewfinder to store its full linear radiance map for non-destructive exposure tuning.</string>
+</resources>
